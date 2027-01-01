@@ -1,0 +1,580 @@
+{
+  "name": "Tsuzuki",
+  "player": {
+    "youtubeEmbed": "https://www.youtube-nocookie.com/embed/",
+    "providers": [
+      {
+        "host": "darkanimes.com",
+        "serverPicker": {
+          "button": ".msp-server",
+          "name": ".msp-server-name",
+          "language": ".msp-lang",
+          "list": ".msp-list",
+          "group": "data-lang",
+          "notice": ".msp-notice-btn"
+        },
+        "sandbox": false
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "tsuzuki.jkanime",
+      "name": "JKAnime",
+      "version": "1.0.0",
+      "kinds": [
+        "anime"
+      ],
+      "languages": [
+        "ja+es"
+      ],
+      "content": [
+        "video"
+      ],
+      "hosts": [
+        "jkanime.net",
+        "cdn.jkdesa.com"
+      ],
+      "script": "jkanime.js",
+      "sha256": "5c18e169ad1754719c18917cab79ca6a2bce1083d76cd7019a98b8392e829245",
+      "icon": "icons/jkanime.png"
+    },
+    {
+      "id": "tsuzuki.henaojara",
+      "name": "HenaoJara",
+      "version": "1.0.0",
+      "kinds": [
+        "anime"
+      ],
+      "languages": [
+        "es-419"
+      ],
+      "content": [
+        "video"
+      ],
+      "hosts": [
+        "ww1.henaojara.net",
+        "www.yourupload.com",
+        "mega.nz",
+        "voe.sx",
+        "uqload.is",
+        "mixdrop.ps",
+        "bysesukior.com",
+        "mp4upload.com",
+        "www.mp4upload.com"
+      ],
+      "script": "henaojara.js",
+      "sha256": "65e15cbde2edcb727908436044147e7f2c211052b9d34ed15c6853f40bf2830f",
+      "icon": "icons/henaojara.ico"
+    },
+    {
+      "id": "tsuzuki.animeninja",
+      "name": "Ver Anime Ninja",
+      "version": "1.0.0",
+      "kinds": [
+        "anime"
+      ],
+      "languages": [
+        "es-419"
+      ],
+      "content": [
+        "video"
+      ],
+      "hosts": [
+        "veranime.ninja",
+        "image.tmdb.org",
+        "darkanimes.com"
+      ],
+      "script": "animeninja.js",
+      "sha256": "0fe97b7ca1c93c9211a4ffe8ac24d88aa033ff5cf3149aa7c334242f03346900",
+      "icon": "icons/animeninja.png"
+    },
+    {
+      "id": "tsuzuki.latanime",
+      "name": "LatAnime",
+      "version": "1.0.0",
+      "kinds": [
+        "anime"
+      ],
+      "languages": [
+        "es-419"
+      ],
+      "content": [
+        "video"
+      ],
+      "hosts": [
+        "latanime.org",
+        "mega.nz",
+        "voe.sx",
+        "www.mp4upload.com",
+        "playmogo.com",
+        "ok.ru"
+      ],
+      "script": "latanime.js",
+      "sha256": "a51cc18753d1950b5007216519045873306e2c53d04d702188e86e0404b7a761",
+      "icon": "icons/latanime.png"
+    },
+    {
+      "id": "tsuzuki.animev1",
+      "name": "TVAnime (AnimeV1)",
+      "version": "1.0.0",
+      "kinds": [
+        "anime"
+      ],
+      "languages": [
+        "ja+es",
+        "es-419"
+      ],
+      "content": [
+        "video"
+      ],
+      "hosts": [
+        "tvanime.tv",
+        "cdn.animeav1.com",
+        "www.yourupload.com",
+        "mega.nz",
+        "www.mp4upload.com",
+        "voe.sx",
+        "streamtape.com",
+        "player.zilla-networks.com",
+        "ok.ru",
+        "v.tioanime.com"
+      ],
+      "script": "animev1.js",
+      "sha256": "13adde178b9acf3e4296a641a8bf760b7ed8af5db2e232da8835b9cf2b0a1e22",
+      "icon": "icons/animev1.ico"
+    },
+    {
+      "id": "tsuzuki.animelhd",
+      "name": "Anime Latino HD",
+      "version": "1.0.0",
+      "kinds": [
+        "anime"
+      ],
+      "languages": [
+        "es-419"
+      ],
+      "content": [
+        "video"
+      ],
+      "hosts": [
+        "www.animelatinohd.com",
+        "image.tmdb.org",
+        "website.animelatinohd.com"
+      ],
+      "script": "animelhd.js",
+      "sha256": "f646e8039b96e6d417b8cc2b6c54f610f58eda8ac09ae56a5f4daefbc5f93e8f",
+      "icon": "icons/animelhd.png"
+    },
+    {
+      "id": "tsuzuki.doramasia",
+      "name": "Doramasia",
+      "version": "1.0.0",
+      "kinds": [
+        "anime"
+      ],
+      "languages": [
+        "es-419"
+      ],
+      "content": [
+        "video"
+      ],
+      "hosts": [
+        "doramasia.com",
+        "image.tmdb.org",
+        "assets.seriesapi.co",
+        "embedshortener.co"
+      ],
+      "script": "doramasia.js",
+      "sha256": "7b7eafeccc0135fb057e525097aeb2407b93b475eafc62314425d7ab68ce7e87",
+      "icon": "icons/doramasia.png"
+    },
+    {
+      "id": "tsuzuki.seriesdonghua",
+      "name": "Series Donghua",
+      "version": "1.0.0",
+      "kinds": [
+        "anime"
+      ],
+      "languages": [
+        "es-419"
+      ],
+      "content": [
+        "video"
+      ],
+      "hosts": [
+        "seriesdonghua.com"
+      ],
+      "script": "seriesdonghua.js",
+      "sha256": "399835ef7fa95b06285683c0304f372e17570384033c4bdd5b0e166fdabb3294",
+      "icon": "icons/seriesdonghua.png"
+    },
+    {
+      "id": "tsuzuki.mangasin",
+      "name": "Mangas.in",
+      "version": "1.0.0",
+      "kinds": [
+        "manga"
+      ],
+      "languages": [
+        "es-419"
+      ],
+      "content": [
+        "pages"
+      ],
+      "hosts": [
+        "m440.in",
+        "*.m440.in"
+      ],
+      "script": "mangasin.js",
+      "sha256": "57ac8e61305fe9aa14bef037642ecff7c3989fd87b46e34822fd8704a796f199",
+      "icon": "icons/mangasin.png"
+    },
+    {
+      "id": "tsuzuki.leercapitulo",
+      "name": "LeerCapitulo",
+      "version": "1.0.0",
+      "kinds": [
+        "manga",
+        "manhwa"
+      ],
+      "languages": [
+        "es-419"
+      ],
+      "content": [
+        "pages"
+      ],
+      "hosts": [
+        "www.leercapitulo.co",
+        "*.t34798ndc.com"
+      ],
+      "script": "leercapitulo.js",
+      "sha256": "fae8be9032f01338741e4b63ed29b14edda47190cfa6d072005ea2093fb993b3",
+      "icon": "icons/leercapitulo.svg"
+    },
+    {
+      "id": "tsuzuki.mangaoni",
+      "name": "MangaOni",
+      "version": "1.0.0",
+      "kinds": [
+        "manga",
+        "manhwa"
+      ],
+      "languages": [
+        "es-419"
+      ],
+      "content": [
+        "pages"
+      ],
+      "hosts": [
+        "manga-oni.com",
+        "oni.ntr-files.online"
+      ],
+      "script": "mangaoni.js",
+      "sha256": "4ebb33c23feceea34df759c5d8dd940d8cde5d89529be0924e90daf2a7f38543",
+      "icon": "icons/mangaoni.ico"
+    },
+    {
+      "id": "tsuzuki.tioanime",
+      "name": "TioAnime",
+      "hosts": [
+        "tioanime.com",
+        "www.yourupload.com",
+        "mega.nz",
+        "www.mp4upload.com",
+        "voe.sx",
+        "streamtape.com",
+        "player.zilla-networks.com",
+        "ok.ru",
+        "v.tioanime.com",
+        "mp4upload.com"
+      ],
+      "languages": [
+        "ja+es"
+      ],
+      "content": [
+        "video"
+      ],
+      "kinds": [
+        "anime"
+      ],
+      "version": "1.0.0",
+      "script": "tioanime.js",
+      "sha256": "c26bbe694b808b87052482cd556d2ab86f7b2fc6fd60bf0d82f0d7e178c1b156",
+      "icon": "icons/tioanime.png"
+    },
+    {
+      "id": "tsuzuki.animeav1",
+      "name": "AnimeAV1",
+      "hosts": [
+        "animeav1.com",
+        "cdn.animeav1.com",
+        "www.yourupload.com",
+        "mega.nz",
+        "www.mp4upload.com",
+        "voe.sx",
+        "streamtape.com",
+        "player.zilla-networks.com",
+        "ok.ru",
+        "v.tioanime.com"
+      ],
+      "languages": [
+        "ja+es"
+      ],
+      "content": [
+        "video"
+      ],
+      "kinds": [
+        "anime"
+      ],
+      "version": "1.0.0",
+      "script": "animeav1.js",
+      "sha256": "2e97a127996a1bf1e244f06f0b63f619064db2e506f8846c5dbfe6485e775a3f",
+      "icon": "icons/animeav1.png"
+    },
+    {
+      "id": "tsuzuki.donghualife",
+      "name": "DonghuaLife",
+      "hosts": [
+        "donghualife.com",
+        "rumble.com",
+        "geo.dailymotion.com",
+        "www.dailymotion.com",
+        "ok.ru"
+      ],
+      "languages": [
+        "es-419"
+      ],
+      "content": [
+        "video"
+      ],
+      "kinds": [
+        "anime"
+      ],
+      "version": "1.0.0",
+      "script": "donghualife.js",
+      "sha256": "5096491303b7d0f05742664d2066f0404399c90de6e0a67f2da39e6ad81ac9a3",
+      "icon": "icons/donghualife.webp"
+    },
+    {
+      "id": "tsuzuki.hentaila",
+      "name": "HentaiLA",
+      "adult": true,
+      "hosts": [
+        "hentaila.com",
+        "cdn.hentaila.com",
+        "voe.sx",
+        "www.yourupload.com",
+        "www.mp4upload.com",
+        "mega.nz"
+      ],
+      "languages": [
+        "ja+es"
+      ],
+      "content": [
+        "video"
+      ],
+      "kinds": [
+        "anime"
+      ],
+      "version": "1.0.0",
+      "script": "hentaila.js",
+      "sha256": "39d78b432beb0e8462338d2d13e55c3a0af92ae0817c70b36bc835db2fb29844",
+      "icon": "icons/hentaila.ico"
+    },
+    {
+      "id": "tsuzuki.hentaisrd",
+      "name": "HentaiSRD",
+      "adult": true,
+      "hosts": [
+        "hentaird.tv",
+        "my3cloud.com",
+        "lplaygo.com",
+        "byseraguci.com",
+        "vidhidepro.com"
+      ],
+      "languages": [
+        "ja+es"
+      ],
+      "content": [
+        "video"
+      ],
+      "kinds": [
+        "anime"
+      ],
+      "version": "1.0.0",
+      "script": "hentaisrd.js",
+      "sha256": "9dc62bf143283d4a988df2267bba5a9f9a371ccc3f52a4ba9665cfb9c8a739a0",
+      "icon": "icons/hentaisrd.ico"
+    },
+    {
+      "id": "tsuzuki.veohentai",
+      "name": "VeoHentai",
+      "adult": true,
+      "hosts": [
+        "veohentai.com",
+        "hentaiplayer.com"
+      ],
+      "languages": [
+        "ja+es"
+      ],
+      "content": [
+        "video"
+      ],
+      "kinds": [
+        "anime"
+      ],
+      "version": "1.0.0",
+      "script": "veohentai.js",
+      "sha256": "0fb27467de2620a41d852fed369ec71cf0b4852d38e5d520c80a49455a9dfcaf",
+      "icon": "icons/veohentai.ico"
+    },
+    {
+      "id": "tsuzuki.tms",
+      "name": "Anime! on TMS",
+      "hosts": [
+        "www.youtube.com",
+        "www.youtube-nocookie.com",
+        "i.ytimg.com"
+      ],
+      "languages": [
+        "en"
+      ],
+      "content": [
+        "video"
+      ],
+      "kinds": [
+        "anime"
+      ],
+      "version": "1.0.0",
+      "script": "tms.js",
+      "description": "Episodios recientes con doblaje inglés en YouTube.",
+      "adapter": "youtube",
+      "sha256": "6e0f962c5780915f4b1a96b8074e9aff0379d6db734897416570c79921c37e98",
+      "icon": "icons/tms.jpg"
+    },
+    {
+      "id": "tsuzuki.fullanime",
+      "name": "フル☆アニメTV",
+      "hosts": [
+        "www.youtube.com",
+        "www.youtube-nocookie.com",
+        "i.ytimg.com"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "content": [
+        "video"
+      ],
+      "kinds": [
+        "anime"
+      ],
+      "version": "1.0.0",
+      "script": "fullanime.js",
+      "description": "Emisiones recientes en japonés de Kōdansha. Algunas son temporales.",
+      "adapter": "youtube",
+      "sha256": "7cc297801c61ceaddf5a644400a557c2999e7d68e4de30c95dd924aee4099102",
+      "icon": "icons/fullanime.jpg"
+    },
+    {
+      "id": "tsuzuki.itsanime",
+      "name": "It’s Anime · REMOW",
+      "hosts": [
+        "www.youtube.com",
+        "www.youtube-nocookie.com",
+        "i.ytimg.com"
+      ],
+      "languages": [
+        "ja+en"
+      ],
+      "content": [
+        "video"
+      ],
+      "kinds": [
+        "anime"
+      ],
+      "version": "1.0.0",
+      "script": "itsanime.js",
+      "description": "Selección y novedades de YouTube con subtítulos en inglés.",
+      "adapter": "youtube",
+      "sha256": "8b94b5a2586287a6cafa0f4516ce553200b1ecb7443b4acac8cfeac6a68c37ed",
+      "icon": "icons/itsanime.jpg"
+    },
+    {
+      "id": "tsuzuki.abema",
+      "name": "ABEMA",
+      "hosts": [
+        "abema.tv",
+        "image.p-c2-x.abema-tv.com"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "content": [
+        "video"
+      ],
+      "kinds": [
+        "anime"
+      ],
+      "version": "1.0.0",
+      "script": "abema.js",
+      "description": "Selección en japonés. Las temporadas se abren en ABEMA y dependen de la región.",
+      "sha256": "8d3d26d93adde90a25bc63c6b84095ed8887ce281f1b9d7039cf9df4fc7c8f5d",
+      "icon": "icons/abema.png"
+    },
+    {
+      "id": "tsuzuki.mangaplus",
+      "name": "MANGA Plus",
+      "hosts": [
+        "graphql.anilist.co",
+        "s4.anilist.co",
+        "mangaplus.shueisha.co.jp"
+      ],
+      "languages": [
+        "en",
+        "es",
+        "fr",
+        "pt",
+        "de",
+        "th"
+      ],
+      "content": [
+        "pages"
+      ],
+      "kinds": [
+        "manga"
+      ],
+      "version": "1.0.0",
+      "script": "mangaplus.js",
+      "description": "Catálogo de AniList. Elige una edición para abrir el lector oficial.",
+      "adapter": "licensed",
+      "sha256": "645990ffa34bb549515f0a3161a539c22f611fed2f33dec4d1bb9b51d349637f",
+      "icon": "icons/mangaplus.png"
+    },
+    {
+      "id": "tsuzuki.jumpplus",
+      "name": "少年ジャンプ＋",
+      "hosts": [
+        "shonenjumpplus.com",
+        "cdn-scissors.gigaviewer.com",
+        "cdn-ak-img.shonenjumpplus.com",
+        "cdn-ak.shonenjumpplus.com"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "content": [
+        "pages"
+      ],
+      "kinds": [
+        "manga"
+      ],
+      "version": "1.0.0",
+      "script": "jumpplus.js",
+      "description": "Capítulos en japonés en el lector oficial de Shūeisha.",
+      "sha256": "285559f72c0f38e457f2869623d09a54935297cec69a696eb7864200170ed07a",
+      "icon": "icons/jumpplus.png"
+    }
+  ]
+}
